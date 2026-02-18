@@ -31,6 +31,9 @@ Plusieurs objets IoT communiquent entre eux pour améliorer la sécurité et l�
  📂 Fichier du projet
 - `IoT Smart Home.pkt`
 
+ ✨ Contributions
+- Les contributions et les remarques sont les bienvenues. 
+
  ✨ Auteur
 GNANZIM Essodéwa Patrice   
 Étudiant en 3ᵉ année – Informatique & Systèmes  
